@@ -1,0 +1,23 @@
+# Cookies (含敏感信息，不要上传)
+cookies/bili_cookies_netscape.txt
+cookies/.bili_cookies
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 下载输出目录（本地路径）
+downloads/
+
+# 临时文件
+*.tmp
+*.log

@@ -1,0 +1,62 @@
+{
+  "_说明": "B站下载器默认配置模板。复制此文件并修改 url 和 save_path 即可创建新任务。",
+
+  "// ===== 必填 =====": "",
+  "url": "https://space.bilibili.com/UID/lists/SERIES_ID?type=series",
+  "save_path_win": "\\\\RS3621\\CompanyShare-Confidential\\Persons\\jiangyichen\\videodownload\\文件夹名",
+  "save_path_linux": "/mnt/nas_RS3621_confidential/videodownload/文件夹名",
+
+  "// ===== 下载模式 =====": "",
+  "mode": "series",
+  "_mode_options": "series (系列合集) | space_videos (主页视频搜索) | single_video (单个视频)",
+  "_mode_series": "url 填系列链接: https://space.bilibili.com/UID/lists/LIST_ID?type=series",
+  "_mode_space_videos": "url 填空间搜索链接: https://space.bilibili.com/UID/video?keyword=关键词",
+  "_mode_single_video": "url 填视频链接: https://www.bilibili.com/video/BVxxx/",
+
+  "// ===== 下载类型 =====": "",
+  "download_type": "audio",
+  "_download_type_options": "audio (仅音频) | video (仅视频) | video+audio (视频+音频)",
+
+  "// ===== 音频设置 =====": "",
+  "audio_format": "wav",
+  "_audio_format_options": "wav | mp3 | flac | aac | m4a",
+  "audio_quality": "0",
+  "_audio_quality_note": "0=最高质量, 9=最低质量",
+
+  "// ===== 视频设置 (仅 video / video+audio 模式) =====": "",
+  "video_quality": "best",
+  "_video_quality_options": "best | 1080 | 720 | 480 | 360",
+
+  "// ===== 输出设置 =====": "",
+  "output_template": "%(title)s.%(ext)s",
+  "no_overwrites": true,
+
+  "// ===== 认证 =====": "",
+  "cookies_file_win": "E:\\Jioben\\bilibili-downloader\\cookies\\bili_cookies_netscape.txt",
+  "cookies_file_linux": "/mnt/project/Jioben/bilibili-downloader/cookies/bili_cookies_netscape.txt",
+
+  "// ===== 速度与限流控制 =====": "",
+  "sleep_requests": 1,
+  "_sleep_requests_note": "每个HTTP请求前等待秒数，B站建议1-3秒",
+  "sleep_interval": 3,
+  "_sleep_interval_note": "每个视频之间等待秒数",
+  "concurrent_fragments": 4,
+  "_concurrent_fragments_note": "并发下载片段数",
+
+  "// ===== 重试设置 =====": "",
+  "retries": 10,
+  "extractor_retries": 10,
+  "fragment_retries": 10,
+
+  "// ===== 断点续传 =====": "",
+  "playlist_start": 1,
+  "_playlist_start_note": "从第N个视频开始下载，用于续传。默认1",
+
+  "// ===== 请求头 =====": "",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "referer": "https://www.bilibili.com/",
+
+  "// ===== 元数据 =====": "",
+  "name": "任务名称",
+  "created": "2026-07-23"
+}
